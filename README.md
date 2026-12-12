@@ -2,6 +2,8 @@
 Have you ever thought "Wow, My Google Nest Hub is totally useless for me"
 Well you're in luck, with me and Claude's detailed tutorial on how to change that!
 
+(there is a copy of the following tutorial in the nestdeck-lyrics folder)
+
 
 # NestDeck Lyrics
 
