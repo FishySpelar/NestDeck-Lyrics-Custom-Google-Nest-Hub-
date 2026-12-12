@@ -83,4 +83,4 @@ Paste the contents of `theme.css` into your deck's CSS box in the NestDeck edito
 
 ## Credits
 
-Built with help from Claude, an AI model by Anthropic. Lyrics come from LRCLIB. This is an unofficial project, not affiliated with Spotify, Google or NestDeck.
+Built by @mr.rotmos on Discord or @FishySpelar on Github with help from Claude, an AI model by Anthropic. Lyrics come from LRCLIB. This is an unofficial project, not affiliated with Spotify, Google or NestDeck.
