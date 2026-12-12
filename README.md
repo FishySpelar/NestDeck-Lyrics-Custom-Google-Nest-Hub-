@@ -94,6 +94,12 @@ Paste the contents of `theme.css` into your deck's CSS box in the NestDeck edito
 | Changes don't show | End **Python** in Task Manager, start the script and reload the deck |
 | Delayed? | Well unfortunately that's not a problem I know how to fix. Also it isn't that bad waiting 2 seconds when you take this whole project into account |
 
+## Cool Stuff
+- This repo is licensed under the MIT license, like the GitHub manual says, you can't go wrong with the MIT license.
+- I was thinking of making a no reverse engineering license but I like open source, so I went with an open source license. I'm not powertripping
+- If you do somehow reverse engineer the .exe file, a link back to the repo would be appreciated. 
+
+
 ## Credits
 
 Built by @mr.rotmos on Discord or @FishySpelar on Github with help from Claude, an AI model by Anthropic. Lyrics come from LRCLIB. This is an unofficial project, not affiliated with Spotify, Google or NestDeck.
