@@ -33,13 +33,12 @@ Live lyrics from Spotify on a Google Nest Hub, inside a [NestDeck](https://nestd
 
 Everyone should make their own app and use their own Client ID.
 
-## 2. Run the script
+## 2. Run the executable
 
 Download this project, open its folder, type `cmd` in the address bar and run:
 
 ```
-pip install requests
-python nestlyrics.pyw
+start nestlyrics.exe
 ```
 
 Paste your Client ID and approve the sign-in in your browser. Leave the window open.
@@ -65,7 +64,7 @@ https://your-pc.your-tailnet.ts.net/your-secret-code/
 ## 5. Start with Windows
 
 1. Press **Win+R**, type `shell:startup` and press Enter.
-2. Right-drag `nestlyrics.py` into that folder and choose **Create shortcuts here**.
+2. Right-drag `nestlyrics.exe` into that folder and choose **Create shortcuts here**.
 3. Stop the copy in your Command Prompt, then restart your PC.
 
 It now runs hidden when you log in. Tailscale must start with Windows too.
@@ -79,6 +78,10 @@ Paste the contents of `theme.css` into your deck's CSS box in the NestDeck edito
 - Tailscale Funnel is **public**. Anyone with your full link can see what you're playing.
 - Never share or upload `nestlyrics.json` (your sign-in) or `nestlyrics-link.txt` (your secret link). Blur the link in screenshots.
 - To turn off public access: `tailscale funnel reset`
+
+## Disclaimers
+- You have to login via Spotify again about every 6 months or so.
+- The Tailscale Funnel key also expires, by default about every 180 days. To disable this head over to https://console.tailscale.com/admin/machines and press "Disable Key Expiry" on your machine.
 
 ## Troubleshooting
 
