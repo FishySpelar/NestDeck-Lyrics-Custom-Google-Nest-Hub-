@@ -1,6 +1,6 @@
 # NestDeck Lyrics
 
-Have you ever thought "Wow, I really don't do anything with my Nest Hub"
+## Have you ever thought "Wow, I really don't do anything with my Nest Hub"
 Well you're in luck
 With the help of tools like NestDeck you can make it possible!
 First off i'm going to tell you how to install Nest Deck because i'm not a horrible person, so I won't be gatekeeping this.
