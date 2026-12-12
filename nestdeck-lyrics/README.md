@@ -1,5 +1,14 @@
 # NestDeck Lyrics
 
+Have you ever thought "Wow, I really don't do anything with my Nest Hub"
+Well you're in luck
+With the help of tools like NestDeck you can make it possible!
+First off i'm going to tell you how to install Nest Deck because i'm not a horrible person, so I won't be gatekeeping this.
+Head on over to https://nestdeck.base64.pt/ and press the huge Download button. For all my paranoid people don't worry it's not a virus.
+From on there you can follow a YouTube tutorial, or figure it out yourself (which is reqlly easy for all my techy people)
+Anyway the rest of the tutorial is in here. You're welcome
+
+
 Live lyrics from Spotify on a Google Nest Hub, inside a [NestDeck](https://nestdeck.base64.pt/) webview.
 
 - Line-synced lyrics with an estimated karaoke sweep
