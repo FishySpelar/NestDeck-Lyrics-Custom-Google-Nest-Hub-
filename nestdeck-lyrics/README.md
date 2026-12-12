@@ -56,7 +56,7 @@ https://your-pc.your-tailnet.ts.net/your-secret-code/
 ## 5. Start with Windows
 
 1. Press **Win+R**, type `shell:startup` and press Enter.
-2. Right-drag `nestlyrics.pyw` into that folder and choose **Create shortcuts here**.
+2. Right-drag `nestlyrics.py` into that folder and choose **Create shortcuts here**.
 3. Stop the copy in your Command Prompt, then restart your PC.
 
 It now runs hidden when you log in. Tailscale must start with Windows too.
