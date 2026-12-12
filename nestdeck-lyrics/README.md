@@ -89,6 +89,7 @@ Paste the contents of `theme.css` into your deck's CSS box in the NestDeck edito
 | Sweep is early or late | It's estimated from line timings, not word timings |
 | "Signed out" | End **Python** in Task Manager, then run `python nestlyrics.pyw` again |
 | Changes don't show | End **Python** in Task Manager, start the script and reload the deck |
+| Delayed? | Well unfortunately that's not a problem I know how to fix. Also it isn't that bad waiting 2 seconds when you take this whole project into account |
 
 ## Credits
 
