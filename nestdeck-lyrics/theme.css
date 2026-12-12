@@ -1,0 +1,41 @@
+/* Screen: flat graphite, so the keys stand out */
+.nesthubcontent {
+    background: #101317;
+    color: #e8edf2;
+    font-family: "Google Sans", Roboto, "Segoe UI", sans-serif;
+}
+
+/* Keys: raised hardware buttons with a lit top edge */
+.deckItem {
+    box-sizing: border-box;
+    text-align: center;
+    padding: 10px;
+    background: linear-gradient(180deg, #252b33, #1b2027);
+    border: 1px solid #303844;
+    border-top-color: #465161;
+    border-radius: 14px;
+    box-shadow: 0 4px 0 #07090b;
+    transition: transform 80ms, box-shadow 80ms, background 80ms;
+}
+
+/* Press: the key sinks and lights up */
+.deckItem:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 #07090b;
+    background: #24384f;
+    border-color: #5aa9ff;
+}
+
+/* Icons: one calm accent colour */
+.deckButtonIcon i {
+    color: #7cc0ff;
+}
+
+/* Labels */
+.deckButtonTitle {
+    font-size: inherit;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    color: #e8edf2;
+}
+
