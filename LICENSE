@@ -1,21 +1,205 @@
-MIT License
+WHITEGRID TECHNOLOGIES™ PROPRIETARY SOFTWARE LICENSE
+(WTPSL)
+Version 1.0 — December 2026
 
-Copyright (c) 2026 WhiteGrid Technologies™ / rotmos
+Copyright © 2026 WhiteGrid Technologies™. All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+IMPORTANT
+This licence applies only to a software project or distribution that
+expressly identifies this licence as governing that project. It does not
+automatically apply to every project owned, developed, published, or
+maintained by WhiteGrid Technologies™.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. DEFINITIONS
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1.1 "Licensor" means WhiteGrid Technologies™, or the person or entity
+identified in the relevant project's copyright notice as authorised to
+grant this licence.
+
+1.2 "Software" means the specific software project, application, program,
+source code, object code, executable files, documentation, and original
+assets distributed with or expressly identified as being governed by
+this licence.
+
+1.3 "User" means any individual or organisation that downloads, installs,
+accesses, or uses the Software.
+
+1.4 "Third-Party Components" means libraries, packages, frameworks,
+code, assets, tools, or other materials that are not owned by the
+Licensor and are included in, distributed with, or used by the Software.
+
+2. OWNERSHIP AND COPYRIGHT
+
+2.1 The Software's original components are and remain the intellectual
+property of the Licensor or its respective rights holders.
+
+2.2 Except for the limited permission expressly granted in Section 3,
+no ownership, copyright, patent, trademark, or other intellectual
+property right is transferred to the User.
+
+2.3 All rights not expressly granted under this licence are reserved
+by the Licensor.
+
+2.4 Third-Party Components are not claimed as the Licensor's property
+merely because they are used by or distributed with the Software.
+
+3. LIMITED RIGHT TO USE
+
+3.1 Subject to compliance with this licence, the Licensor grants the
+User a limited, non-exclusive, non-transferable, non-sublicensable
+permission to install and use the Software for the User's own lawful
+personal or internal purposes.
+
+3.2 The User may make a reasonable backup copy solely for archival
+or recovery purposes, provided that the backup is not distributed
+or used to bypass the restrictions in this licence.
+
+3.3 This licence does not grant permission to publish, sell, sublicense,
+rent, lease, host for third parties, or otherwise commercially exploit
+the Software unless the Licensor gives prior written permission.
+
+4. RESTRICTIONS
+
+Unless the Licensor has given prior written permission, and subject
+always to rights that cannot lawfully be restricted, the User must not:
+
+4.1 Modify, adapt, translate, alter, or create derivative works of
+the Software's original components.
+
+4.2 Redistribute, republish, mirror, upload, share, sell, sublicense,
+rent, lease, or otherwise make copies of the Software available
+to third parties.
+
+4.3 Remove, obscure, or alter copyright notices, licence notices,
+authorship information, or other proprietary notices included with
+the Software.
+
+4.4 Claim authorship of the Software or falsely represent that the
+Software was independently developed by the User.
+
+4.5 Use the Licensor's names, logos, trademarks, or branding in a
+way that suggests endorsement, sponsorship, or affiliation without
+written permission.
+
+4.6 Circumvent technical restrictions or access controls included
+in the Software, except where applicable law grants a right to do so.
+
+4.7 Reverse engineer, decompile, or disassemble the Software, except
+to the extent that applicable law expressly permits such activity
+and does not allow that permission to be excluded by contract.
+
+5. THIRD-PARTY COMPONENTS AND THEIR LICENCES
+
+5.1 The Software may include, bundle, link to, or interact with
+Third-Party Components. Those components remain subject to their
+own copyright notices, licence terms, and conditions.
+
+5.2 This licence does not replace, override, or reduce permissions
+or obligations arising under a Third-Party Component's licence.
+
+5.3 Where a Third-Party Component's licence permits rights that this
+licence does not grant for the Licensor's original components, the
+User may exercise those third-party rights for that component,
+subject to the applicable third-party licence.
+
+5.4 The Licensor will provide or preserve third-party licence texts,
+copyright notices, attribution information, and other notices where
+required by the applicable third-party licences.
+
+5.5 A separate THIRD_PARTY_NOTICES file may identify included
+components and provide their applicable licence notices.
+
+5.6 The User is responsible for complying with the terms applicable
+to Third-Party Components when using or redistributing those
+components.
+
+6. UPDATES AND NEW VERSIONS
+
+6.1 The Licensor may, but is not required to, provide updates,
+patches, new features, or future versions of the Software.
+
+6.2 Unless a release states otherwise, each release is governed by
+the licence notice supplied with that release.
+
+6.3 The Licensor may publish a revised version of this licence.
+A revised licence does not automatically change the terms governing
+a previously released version unless the Licensor clearly states
+that it does and has the legal right to do so.
+
+7. TERMINATION
+
+7.1 This licence terminates automatically if the User materially
+breaches its terms.
+
+7.2 Following termination, the User must stop using the Software
+and, where legally permitted, delete copies that the User is no
+longer authorised to retain.
+
+7.3 Termination does not remove or alter rights and obligations
+that apply independently under Third-Party Component licences.
+
+7.4 Any provisions that by their nature should continue after
+termination will remain in effect, including ownership, disclaimers,
+limitations of liability, and applicable dispute provisions.
+
+8. DISCLAIMER OF WARRANTY
+
+8.1 To the maximum extent permitted by applicable law, the Software
+is provided "AS IS" and "AS AVAILABLE", without warranties or
+conditions of any kind, whether express, implied, or statutory.
+
+8.2 To the maximum extent permitted by applicable law, the Licensor
+disclaims implied warranties including merchantability, fitness for
+a particular purpose, non-infringement, availability, and accuracy.
+
+8.3 The Licensor does not warrant that the Software will be
+uninterrupted, error-free, compatible with every system, or free
+from defects.
+
+9. LIMITATION OF LIABILITY
+
+9.1 To the maximum extent permitted by applicable law, the Licensor
+will not be liable for indirect, incidental, special, exemplary,
+punitive, or consequential loss arising from the use of, inability
+to use, or distribution of the Software.
+
+9.2 Nothing in this licence excludes or limits liability where such
+exclusion or limitation is prohibited by applicable law.
+
+10. NO ADDITIONAL RIGHTS
+
+10.1 No rights are granted by implication, estoppel, exhaustion,
+or otherwise, except where applicable law requires otherwise.
+
+10.2 Access to the Software, publication of its executable files,
+or availability of its source code does not by itself grant
+permission to modify or redistribute the Licensor's original
+components.
+
+11. PERMISSIONS AND CONTACT
+
+Requests for permission to modify, redistribute, commercially use,
+or otherwise use the Software beyond the rights granted by this
+licence must be made to the Licensor through its official
+communication channels.
+
+12. GOVERNING LAW AND MANDATORY RIGHTS
+
+12.1 This licence is subject to applicable law.
+
+12.2 Any governing-law or jurisdiction clause for a particular
+Software project should be stated in that project's distribution
+materials where appropriate.
+
+12.3 Nothing in this licence is intended to exclude, restrict, or
+waive any consumer, statutory, interoperability, accessibility,
+or other right that cannot lawfully be excluded, restricted, or
+waived.
+
+END OF LICENCE
+
+WhiteGrid Technologies™
+Copyright © 2026. All Rights Reserved.
+
+WhiteGrid Technologies™ Proprietary Software License (WTPSL)
+Version 1.0
